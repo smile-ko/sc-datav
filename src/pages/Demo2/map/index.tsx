@@ -12,8 +12,8 @@ import type { CityGeoJSON } from "@/types/map";
 import scMapData from "@/assets/sc.json";
 import scOutlineData from "@/assets/sc_outline.json";
 
-const mapData = scMapData as CityGeoJSON,
-  outlineData = scOutlineData as CityGeoJSON;
+const mapData = scMapData as unknown as CityGeoJSON,
+  outlineData = scOutlineData as unknown as CityGeoJSON;
 
 const CanvasWrapper = styled.div`
   position: absolute;

@@ -18,7 +18,7 @@ import textureMap from "@/assets/sc_map.png";
 import scNormalMap from "@/assets/sc_normal_map.png";
 import scDisplacementMap from "@/assets/sc_displacement_map.png";
 
-const data = scMapData as CityGeoJSON;
+const data = scMapData as unknown as CityGeoJSON;
 
 export default function BaseMap({ projection }: { projection: GeoProjection }) {
   const newStyle = useMapStyleStore((s) => s.newStyle);
