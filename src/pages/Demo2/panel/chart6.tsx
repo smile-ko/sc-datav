@@ -8,7 +8,7 @@ const data = Array.from({ length: 50 }, (_, k) => ({
   value5: (
     <span
       style={{
-        color: k % 2 === 0 ? "#ffa800" : "#ea580c",
+        color: k % 2 === 0 ? "#00A85C" : "#00793F",
       }}>
       {k % 2 === 0 ? "Đang xử lý" : "Đã xử lý"}
     </span>

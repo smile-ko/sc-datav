@@ -18,7 +18,7 @@ const TooltipBox = styled.div`
 const CityName = styled.div`
   font-weight: bold;
   margin-bottom: 8px;
-  color: #ea580c;
+  color: #00793F;
 `;
 
 const DataItem = styled.div`

@@ -3,7 +3,7 @@ import { LineChart } from "echarts/charts";
 import styled from "styled-components";
 import NumberAnimation from "@/components/numberAnimation";
 
-const colors = ["#fbdf88", "#ea580c"];
+const colors = ["#7DCEA0", "#00793F"];
 const data = [270, 400, 380, 420, 300, 410, 400, 330, 210, 290];
 
 const Wrapper = styled.div`
@@ -32,7 +32,7 @@ const StatisticsNumber = styled(NumberAnimation)`
   gap: 4px;
   font-size: 28px;
   font-weight: 600;
-  color: #ea580c;
+  color: #00793F;
 
   &::after {
     content: "tỷ tệ";
@@ -53,7 +53,7 @@ const Statistics1Number = styled(NumberAnimation)`
   font-size: 20px;
   font-weight: 600;
   margin-left: 16px;
-  color: #ea580c;
+  color: #00793F;
 `;
 
 const CompanyIcon = styled.svg.attrs({

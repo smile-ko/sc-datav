@@ -40,7 +40,7 @@ export default function Base(props: BaseProps) {
 
   const projection = useMemo(() => {
     return geoMercator()
-      .center(data.features[0].properties.centroid)
+      .center([106.38, 16.82])
       .translate([0, 0]);
   }, [data]);
 

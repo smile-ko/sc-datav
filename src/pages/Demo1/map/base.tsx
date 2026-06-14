@@ -43,7 +43,7 @@ export default function Base(props: BaseProps) {
 
   const projection = useMemo(() => {
     return geoMercator()
-      .center(data.features[0].properties.centroid)
+      .center([106.38, 16.82])
       .scale(1000)
       .translate([0, 0]);
   }, [data]);
@@ -94,9 +94,9 @@ export default function Base(props: BaseProps) {
     });
 
     tl.to(camera.position, {
-      x: 60,
-      y: 125,
-      z: 160,
+      x: 0,
+      y: 100,
+      z: 120,
       duration: 2,
       ease: "circ.out",
     });
@@ -121,7 +121,7 @@ export default function Base(props: BaseProps) {
       ref={groupRef}
       rotation={[-Math.PI / 2, 0, 0]}
       scale-z={0.01}
-      position-x={20}>
+      position-x={0}>
       {regions.map((region, idx) => (
         <City
           key={idx}

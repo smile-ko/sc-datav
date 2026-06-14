@@ -28,8 +28,8 @@ const Button = styled.button<{ $active?: boolean }>`
   pointer-events: auto;
   position: relative;
   background: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(234, 88, 12, 0.2);
-  color: #d35400;
+  border: 1px solid rgba(0, 121, 63, 0.2);
+  color: #006633;
   width: 50px;
   height: 50px;
   border-radius: 12px;
@@ -49,7 +49,7 @@ const Button = styled.button<{ $active?: boolean }>`
     height: 100%;
     background: linear-gradient(
       135deg,
-      rgba(234, 88, 12, 0.1) 0%,
+      rgba(0, 121, 63, 0.1) 0%,
       transparent 100%
     );
     opacity: 0;
@@ -58,9 +58,9 @@ const Button = styled.button<{ $active?: boolean }>`
 
   &:hover {
     transform: translateY(-5px) scale(1.1);
-    border-color: #ff6715;
-    box-shadow: 0 0 15px rgba(255, 103, 21, 0.4);
-    color: #ff6715;
+    border-color: #00884A;
+    box-shadow: 0 0 15px rgba(0, 121, 63, 0.4);
+    color: #00884A;
   }
 
   &:hover::before {
@@ -68,7 +68,7 @@ const Button = styled.button<{ $active?: boolean }>`
   }
 
   &.active:hover {
-    box-shadow: 0 6px 20px rgba(255, 103, 21, 0.7);
+    box-shadow: 0 6px 20px rgba(0, 121, 63, 0.7);
   }
 
   ${(props) =>
@@ -76,10 +76,10 @@ const Button = styled.button<{ $active?: boolean }>`
     `
         width: 60px;
         height: 60px;
-        background: linear-gradient(135deg, #ff6715 0%, #ff8c00 100%);
+        background: linear-gradient(135deg, #00884A 0%, #00994D 100%);
         color: white !important;
         border: none;
-        box-shadow: 0 4px 15px rgba(255, 103, 21, 0.5);
+        box-shadow: 0 4px 15px rgba(0, 121, 63, 0.5);
         margin-bottom: 5px;
     `}
 `;
@@ -108,14 +108,14 @@ const Bg = () => (
     <path
       d="M0,100 Q320,100 470,100 Q620,80 720,60 Q960,10 1200,60 Q1300,80 1450,100 Q1600,100 1920,100"
       fill="none"
-      stroke="#ff6715"
+      stroke="#00884A"
       strokeWidth="1"
       strokeOpacity="0.4"></path>
 
     <path
       d="M720,60 Q960,10 1200,60"
       fill="none"
-      stroke="#ff6715"
+      stroke="#00884A"
       strokeWidth="2"
       strokeLinecap="round"></path>
   </svg>

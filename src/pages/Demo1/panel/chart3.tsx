@@ -46,7 +46,7 @@ export default function Charts3() {
             <span
               style={{
                 color:
-                  value4 > 90 ? "#fbdf88" : value4 > 60 ? "#ffa800" : "#ea580c",
+                  value4 > 90 ? "#7DCEA0" : value4 > 60 ? "#00A85C" : "#00793F",
               }}>
               {value4
                 .toLocaleString("zh-CN", {

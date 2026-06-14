@@ -26,7 +26,7 @@ const GridWrapper = styled.div`
 const Card = styled.div`
   position: relative;
   background: rgba(255, 245, 232, 0.65);
-  border: 1px solid rgba(255, 145, 0, 0.3);
+  border: 1px solid rgba(0, 121, 63, 0.3);
   position: relative;
   padding: 15px;
   backdrop-filter: blur(4px);
@@ -43,8 +43,8 @@ const Card = styled.div`
     left: -1px;
     width: 10px;
     height: 10px;
-    border-top: 2px solid #ea580c;
-    border-left: 2px solid #ea580c;
+    border-top: 2px solid #00793F;
+    border-left: 2px solid #00793F;
     transition: all 0.3s ease;
     pointer-events: none;
   }
@@ -56,8 +56,8 @@ const Card = styled.div`
     right: -1px;
     width: 10px;
     height: 10px;
-    border-bottom: 2px solid #ea580c;
-    border-right: 2px solid #ea580c;
+    border-bottom: 2px solid #00793F;
+    border-right: 2px solid #00793F;
     transition: all 0.3s ease;
     pointer-events: none;
   }
@@ -74,7 +74,7 @@ const CardTitle = styled.div`
   font-size: 18px;
   margin-bottom: 10px;
   padding-left: 10px;
-  border-left: 4px solid #fdb961;
+  border-left: 4px solid #2ECC71;
   display: flex;
   justify-content: space-between;
   align-items: center;

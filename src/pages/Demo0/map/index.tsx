@@ -17,15 +17,15 @@ export default function Index() {
 
   const projection = useMemo(() => {
     return geoMercator()
-      .center(data.features[0].properties.centroid)
+      .center([106.38, 16.82])
       .translate([0, 0]);
   }, []);
 
   useLayoutEffect(() => {
     const tween = gsap.fromTo(
       camera.position,
-      { x: -50, y: 50, z: 150 },
-      { x: 0, y: 80, z: 100, duration: 1.5, ease: "sine.inOut" }
+      { x: -30, y: 60, z: 120 },
+      { x: 0, y: 80, z: 80, duration: 1.5, ease: "sine.inOut" }
     );
 
     return () => {

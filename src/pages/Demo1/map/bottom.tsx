@@ -81,7 +81,7 @@ export default function Bottom() {
           transparent
           blending={NormalBlending}
           map={gaoGuang1Tex}
-          color="#fbdf88"
+          color="#7DCEA0"
         />
       </mesh>
       <mesh ref={meshRef1} position-z={0.1}>
@@ -89,7 +89,7 @@ export default function Bottom() {
         <meshBasicMaterial
           transparent
           map={rotationBorder1Tex}
-          color="#fbdf88"
+          color="#7DCEA0"
           opacity={0.2}
           depthWrite={false}
           blending={NormalBlending}
@@ -100,7 +100,7 @@ export default function Bottom() {
         <meshBasicMaterial
           transparent
           map={rotationBorder2Tex}
-          color="#fbdf88"
+          color="#7DCEA0"
           opacity={0.4}
           depthWrite={false}
           blending={NormalBlending}
@@ -112,7 +112,7 @@ export default function Bottom() {
           transparent
           map={gridTex}
           alphaMap={gridBlackTex}
-          color="#fbdf88"
+          color="#7DCEA0"
           opacity={0.1}
           depthWrite={false}
           blending={NormalBlending}
@@ -124,7 +124,7 @@ export default function Bottom() {
           transparent
           map={gridTex}
           alphaMap={gridBlackTex}
-          color="#ea580c"
+          color="#00793F"
           opacity={0.5}
           depthWrite={false}
           blending={NormalBlending}

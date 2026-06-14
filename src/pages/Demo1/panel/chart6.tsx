@@ -15,7 +15,7 @@ type BarOption = ComposeOption<
 >;
 
 const data = [3000, 2000, 4000, 5000, 4500];
-const colors = ["#fbdf88", "#ea580c"];
+const colors = ["#7DCEA0", "#00793F"];
 const xData = [
   "Dưới 50 vạn",
   "50～100 vạn",

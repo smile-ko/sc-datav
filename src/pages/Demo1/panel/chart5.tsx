@@ -12,7 +12,7 @@ type PieOption = ComposeOption<
   PieSeriesOption | TooltipComponentOption | LegendComponentOption
 >;
 
-const color = ["#fbdf88", "#ffa800", "#ff5b00", "#ff3000"];
+const color = ["#7DCEA0", "#00A85C", "#006633", "#005522"];
 
 const trafficWay = [
   { name: "Quý 1", value: 20 },

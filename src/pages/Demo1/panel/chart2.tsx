@@ -25,7 +25,7 @@ type LineOption = ComposeOption<
   | MarkPointComponentOption
 >;
 
-const colors = ["#fbdf88", "#ea580c"];
+const colors = ["#7DCEA0", "#00793F"];
 const dataType = { type1: "Cùng kỳ năm nay", type2: "Cùng kỳ năm trước" };
 
 let data: [string[], number[], number[]] = [[], [], []];

@@ -22,7 +22,7 @@ type BarOption = ComposeOption<
   | GridComponentOption
 >;
 
-const colors = ["#fbdf88", "#ea580c"];
+const colors = ["#7DCEA0", "#00793F"];
 
 const citys = Object.keys(cityData);
 

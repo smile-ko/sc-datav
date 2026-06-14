@@ -15,9 +15,9 @@ const Title = styled.div`
   font-size: 36px;
   letter-spacing: 8px;
   color: #fff;
-  text-shadow: 0 8px 10px rgba(255, 145, 0, 0.8);
+  text-shadow: 0 8px 10px rgba(0, 121, 63, 0.8);
   font-weight: 700;
-  background: linear-gradient(to bottom, #ea580c, #ff9100);
+  background: linear-gradient(to bottom, #00793F, #009955);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   text-align: center;
@@ -28,9 +28,9 @@ const Title = styled.div`
     font-size: 12px;
     letter-spacing: 12px;
     text-align: center;
-    color: rgba(255, 145, 0, 0.6);
+    color: rgba(0, 121, 63, 0.6);
     margin-top: -5px;
-    -webkit-text-fill-color: rgba(255, 145, 0, 0.6);
+    -webkit-text-fill-color: rgba(0, 121, 63, 0.6);
   }
 `;
 
@@ -94,7 +94,7 @@ const Bg = styled.svg.attrs({
       <path
         d="M0,60 L620,60 L670,80 L960,80"
         fill="none"
-        stroke="#ff6715"
+        stroke="#00884A"
         strokeWidth="4"
         mask="url(#svgline-1)"
       />
@@ -102,7 +102,7 @@ const Bg = styled.svg.attrs({
       <path
         d="M1920,60 L1300,60 L1250,80 L960,80"
         fill="none"
-        stroke="#ff6715"
+        stroke="#00884A"
         strokeWidth="4"
         mask="url(#svgline-2)"
       />
