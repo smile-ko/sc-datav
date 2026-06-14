@@ -166,16 +166,16 @@ export default function Bottom() {
                 #endif
                 
                 float r = uTime * uSpeed;
-                //光环宽度
+                // Chiều rộng vầng sáng
                 float w = 0.0; 
                 if(w>uWidth){
                     w = uWidth;
                 }else{
                     w = uTime * 5.0;
                 }
-                //几何中心点
+                // Điểm trung tâm hình học
                 vec2 center = vec2(0.0, 0.0); 
-                // 距离圆心的距离
+                // Khoảng cách đến tâm
                 float rDistance = distance(vPosition.xz, center);
                 if(uDir==2.0){
                     rDistance = distance(vPosition.xy, center);
@@ -185,13 +185,13 @@ export default function Bottom() {
                 if(rDistance < r + w) {
                     per = (rDistance - r) / w;
                     outgoingLight = mix(outgoingLight, uColor, per);
-                    // 获取0->透明度的插值
+                    // Lấy nội suy 0->độ trong suốt
                     float alphaV = mix(0.0,diffuseColor.a,per);
                     gl_FragColor = vec4(outgoingLight,  alphaV);
                 } else {
                     per = (rDistance - r - w) / w;
                     outgoingLight = mix(uColor, outgoingLight, per);
-                    // 获取0->透明度的插值
+                    // Lấy nội suy 0->độ trong suốt
                     float alphaV = mix(diffuseColor.a,0.0,per);
                     gl_FragColor = vec4(outgoingLight,  alphaV);
                 }

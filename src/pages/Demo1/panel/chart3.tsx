@@ -13,21 +13,21 @@ export default function Charts3() {
         body: { color: "#000000" },
       }}
       column={[
-        { title: "省份", dataIndex: "value1", noScroll: true },
+        { title: "Tỉnh", dataIndex: "value1", noScroll: true },
         {
-          title: "专利编号",
+          title: "Mã số bằng sáng chế",
           dataIndex: "value2",
           align: "center",
           noScroll: true,
         },
         {
-          title: "处罚金额",
+          title: "Số tiền phạt",
           dataIndex: "value3",
           align: "right",
           noScroll: true,
         },
         {
-          title: "同比百分比",
+          title: "So với cùng kỳ %",
           dataIndex: "value4",
           align: "right",
           noScroll: true,

@@ -18,7 +18,7 @@ const Buttons = styled.div`
   height: 80px;
   display: flex;
   justify-content: center;
-  align-items: flex-end; /* 按钮底部对齐 */
+  align-items: flex-end; /* Căn chỉnh nút ở dưới cùng */
   gap: 30px;
   z-index: 10;
   padding-bottom: 20px;

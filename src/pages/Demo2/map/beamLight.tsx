@@ -31,20 +31,20 @@ const SparklesImplMaterial = extend(
         varying vec2 vUv;
 
         void main() {
-            // 1. 水平发光核心 (中间亮，两侧虚)
+            // 1. Lõi phát sáng ngang (giữa sáng, hai bên mờ)
             float strength = 1.0 - abs(vUv.x - 0.5) * 2.0;
             strength = pow(strength, 2.0);
 
-            // 2. 垂直渐变 (关键修改：两端透明，模拟一段独立的光)
-            // 使用抛物线或正弦波让中间最亮，两头淡出
+            // 2. Gradient dọc (sửa đổi chính: hai đầu trong suốt, mô phỏng một đoạn sáng độc lập)
+            // Sử dụng parabol hoặc sóng sin để giữa sáng nhất, hai đầu mờ dần
             float verticalFade = sin(vUv.y * 3.14159); 
-            // 让两端更锐利一点
+            // Làm cho hai đầu sắc nét hơn
             verticalFade = pow(verticalFade, 0.5);
 
             float brightness = strength * verticalFade * (0.6 + 0.4);
 
-            // 4. 最终颜色
-            vec3 finalColor = uColor * brightness * 2.0; // 增强一点亮度
+            // 4. Màu cuối cùng
+            vec3 finalColor = uColor * brightness * 2.0; // Tăng cường độ sáng
             
             gl_FragColor = vec4(finalColor, brightness * uOpacity);
         }
@@ -76,19 +76,19 @@ const BeamLight = ({}: SparklesProps) => {
 
   useFrame((_, delta) => {
     ref.current.children.forEach((beam) => {
-      // 向上移动
+      // Di chuyển lên trên
       beam.position.y += beam.userData.speed * delta;
 
-      // 边界检查：如果飞得太高，就重置到底部
+      // Kiểm tra ranh giới: nếu bay quá cao thì đặt lại về phía dưới
       if (beam.position.y > beam.userData.resetHeight) {
-        // 随机水平位置
+        // Vị trí ngang ngẫu nhiên
         beam.position.x = (Math.random() - 0.5) * range;
         beam.position.z = (Math.random() - 0.5) * range;
 
-        // 从地底开始生成，避免直接突然出现在视野中
+        // Bắt đầu từ dưới lòng đất, tránh xuất hiện đột ngột trong tầm nhìn
         beam.position.y = 1 - Math.random() * 5;
 
-        // 随机长度 (流光段的长度)
+        // Chiều dài ngẫu nhiên (độ dài đoạn sáng)
         beam.scale.y = 2.0 + Math.random() * 1.0;
       }
     });
@@ -112,8 +112,8 @@ const BeamLight = ({}: SparklesProps) => {
           ]}
           scale={[1, 2.0 + Math.random() * 4.0, 1]}
           userData={{
-            speed: 2 + Math.random(), // 上升速度
-            resetHeight: 10 + Math.random() * 20, // 飞多高后消失
+            speed: 2 + Math.random(), // Tốc độ bay lên
+            resetHeight: 10 + Math.random() * 20, // Độ cao biến mất
           }}>
           <cylinderGeometry args={[0.03, 0.03, 1, 6, 1, true]} />
           <SparklesImplMaterial

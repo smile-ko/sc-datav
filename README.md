@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>数据可视化大屏</h1>
-  <p>基于 Three.js + React 19 + ECharts 的 3D 地图可视化大屏项目</p>
-  <p>包含 3D 地图渲染、轮廓飞线、侧边扫光、多图表联动等丰富功能</p>
+  <h1>Màn hình trực quan hóa dữ liệu</h1>
+  <p>Dự án màn hình lớn trực quan hóa bản đồ 3D dựa trên Three.js + React 19 + ECharts</p>
+  <p>Bao gồm các tính năng: render bản đồ 3D, đường bay viền, quét sáng cạnh, liên kết đa biểu đồ</p>
 
 <p>
     <a href="https://github.com/knight-L/sc-datav/pulls">
@@ -25,90 +25,90 @@
   </p>
 </div>
 
-## 预览
+## Xem trước
 
-| [预览地址](https://knight-l.github.io/sc-datav/#/demo0) | [预览地址](https://knight-l.github.io/sc-datav/#/demo1) |
+| [Đường dẫn xem trước](https://knight-l.github.io/sc-datav/#/demo0) | [Đường dẫn xem trước](https://knight-l.github.io/sc-datav/#/demo1) |
 | ------------------------------------------------------- | ------------------------------------------------------- |
 | ![demo1](./public/demo_0.jpg)                           | ![demo2](./public/demo_1.jpg)                           |
 
-| [预览地址](https://knight-l.github.io/sc-datav/#/demo2) | [预览地址](https://knight-l.github.io/sc-datav/#/demo3) |
+| [Đường dẫn xem trước](https://knight-l.github.io/sc-datav/#/demo2) | [Đường dẫn xem trước](https://knight-l.github.io/sc-datav/#/demo3) |
 | ------------------------------------------------------- | ------------------------------------------------------- |
 | ![demo3](./public/demo_2.jpg)                           | ![demo4](./public/demo_3.jpg)                           |
 
-## 地图轮廓贴图下载工具
+## Công cụ tải ảnh bản đồ viền
 
 [https://github.com/knight-L/sat-hunter](https://github.com/knight-L/sat-hunter)
 
-## 功能特性
+## Tính năng
 
-1. **3D 地图可视化**: 基于 Three.js 的 3D 地图渲染，轮廓飞线动画效果，侧边扫光视觉效果
-2. **省级地图展示**: 四川省地理轮廓精确呈现
-3. **多图表联动**: 柱状图、折线图等多种数据可视化形式
-4. **响应式设计**: 支持多种屏幕尺寸自适应
-5. **实时调试面板**: 使用 Leva 实现参数实时调整
+1. **Trực quan hóa bản đồ 3D**: Render bản đồ 3D dựa trên Three.js, hiệu ứng đường bay viền, hiệu ứng quét sáng cạnh
+2. **Hiển thị bản đồ cấp tỉnh**: Thể hiện chính xác đường viền địa lý tỉnh Tứ Xuyên
+3. **Liên kết đa biểu đồ**: Nhiều hình thức trực quan hóa dữ liệu như biểu đồ cột, biểu đồ đường
+4. **Thiết kế responsive**: Hỗ trợ thích ứng đa kích thước màn hình
+5. **Bảng điều khiển debug thời gian thực**: Sử dụng Leva để điều chỉnh tham số thời gian thực
 
-## 技术栈
+## Công nghệ sử dụng
 
-本项目是一个基于现代 Web 技术的数据可视化大屏应用，主要技术栈包括：
+Đây là ứng dụng màn hình lớn trực quan hóa dữ liệu dựa trên công nghệ Web hiện đại, bao gồm:
 
-- **核心框架**: React 19 + TypeScript
-- **构建工具**: Vite (Rolldown 版本)
-- **3D 可视化**: Three.js + @react-three/fiber + @react-three/drei
-- **数据可视化**: ECharts
-- **地理数据处理**: D3-geo
-- **动画库**: GSAP
-- **样式库**: Styled-components
-- **调试工具**: Leva
-- **自适应布局**: autofit.js
+- **Framework chính**: React 19 + TypeScript
+- **Công cụ build**: Vite (phiên bản Rolldown)
+- **Trực quan hóa 3D**: Three.js + @react-three/fiber + @react-three/drei
+- **Trực quan hóa dữ liệu**: ECharts
+- **Xử lý dữ liệu địa lý**: D3-geo
+- **Thư viện hoạt ảnh**: GSAP
+- **Thư viện style**: Styled-components
+- **Công cụ debug**: Leva
+- **Bố cục thích ứng**: autofit.js
 
-## 目录结构
+## Cấu trúc thư mục
 
 ```
 src/
-├── assets/             # 静态资源文件
-│   ├── sc.json         # 四川省地理数据
-│   └── sc_outline.json # 四川省轮廓数据
-├── components/         # 通用组件
-│   ├── chart.tsx       # 图表组件
-│   └── seamVirtualScroll.tsx # 虚拟滚动组件
-├── hooks/              # 自定义Hooks
-├── pages/SCDataV/      # 数据大屏页面
-│   ├── index.tsx       # 页面入口
-│   ├── scMap.tsx       # 地图组件
-│   ├── flyLine.tsx     # 飞线动画组件
-│   ├── chart1.tsx      # 图表1
-│   ├── chart2.tsx      # 图表2
-│   ├── chart3.tsx      # 图表3
-│   └── content.tsx     # 内容布局组件
-└── App.tsx             # 应用根组件
+├── assets/             # Tài nguyên tĩnh
+│   ├── sc.json         # Dữ liệu địa lý tỉnh Tứ Xuyên
+│   └── sc_outline.json # Dữ liệu đường viền tỉnh Tứ Xuyên
+├── components/         # Component dùng chung
+│   ├── chart.tsx       # Component biểu đồ
+│   └── seamVirtualScroll.tsx # Component cuộn ảo
+├── hooks/              # Custom Hooks
+├── pages/SCDataV/      # Trang màn hình dữ liệu
+│   ├── index.tsx       # Entry trang
+│   ├── scMap.tsx       # Component bản đồ
+│   ├── flyLine.tsx     # Component đường bay
+│   ├── chart1.tsx      # Biểu đồ 1
+│   ├── chart2.tsx      # Biểu đồ 2
+│   ├── chart3.tsx      # Biểu đồ 3
+│   └── content.tsx     # Component bố cục nội dung
+└── App.tsx             # Component gốc ứng dụng
 ```
 
-## 开发指南
+## Hướng dẫn phát triển
 
-### 环境要求
+### Yêu cầu môi trường
 
 - Node.js >= 18
 - PNPM >= 8
 
-### 安装依赖
+### Cài đặt dependencies
 
 ```bash
 pnpm install
 ```
 
-### 开发运行
+### Chạy môi trường phát triển
 
 ```bash
-# 启动开发服务器
+# Khởi động server phát triển
 pnpm dev
 ```
 
-### 构建部署
+### Build và triển khai
 
 ```bash
-# 构建生产版本
+# Build phiên bản production
 pnpm build
 
-# 预览构建结果
+# Xem trước kết quả build
 pnpm preview
 ```

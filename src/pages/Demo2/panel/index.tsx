@@ -136,37 +136,37 @@ export default function Panel() {
         <Card
           ref={leftBox.ref}
           style={{ gridArea: "1 / 1 / 3 / 2" }}
-          title="发电汇总">
+          title="Tổng hợp phát điện">
           <Chart1 />
         </Card>
         <Card
           ref={leftBox1.ref}
           style={{ gridArea: "3 / 1 / 5 / 2" }}
-          title="用电量预测">
+          title="Dự báo điện năng tiêu thụ">
           <Chart2 />
         </Card>
         <Card
           ref={leftBox2.ref}
           style={{ gridArea: "5 / 1 / 7 / 2" }}
-          title="上半年发电情况">
+          title="Tình hình phát điện 6 tháng đầu năm">
           <Chart3 />
         </Card>
         <Card
           ref={rightBox.ref}
           style={{ gridArea: "1 / 4 / 3 / 5" }}
-          title="电网设备数量">
+          title="Số lượng thiết bị lưới điện">
           <Chart4 />
         </Card>
         <Card
           ref={rightBox1.ref}
           style={{ gridArea: "3 / 4 / 5 / 5" }}
-          title="用电大市TOP5">
+          title="TOP5 thành phố tiêu thụ điện lớn">
           <Chart5 />
         </Card>
         <Card
           ref={rightBox2.ref}
           style={{ gridArea: "5 / 4 / 7 / 5" }}
-          title="故障异常">
+          title="Sự cố bất thường">
           <Chart6 />
         </Card>
       </GridWrapper>

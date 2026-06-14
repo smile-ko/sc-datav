@@ -9,13 +9,13 @@ export function useDebounceEffect(
 
   useEffect(() => {
     const handler = setTimeout(() => {
-      // 触发副作用
+      // Kích hoạt side effect
       cleanupRef.current = effect();
     }, delay);
 
     return () => {
       clearTimeout(handler);
-      // 执行上一次 effect 的 cleanup
+      // Thực thi cleanup của effect trước
       if (cleanupRef.current) {
         cleanupRef.current();
       }

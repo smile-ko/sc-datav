@@ -149,37 +149,37 @@ export default function Content() {
       <GridWrapper>
         <Card ref={leftBox.ref} style={{ gridArea: "1 / 1 / 3 / 2" }}>
           <CardTitle>
-            2025年规模指标分析<span>INDICATOR ANALYSIS</span>
+            Phân tích chỉ tiêu quy mô 2025<span>INDICATOR ANALYSIS</span>
           </CardTitle>
           <Chart1 />
         </Card>
         <Card ref={leftBox1.ref} style={{ gridArea: "3 / 1 / 5 / 2" }}>
           <CardTitle>
-            企业税收分析<span>TAX ANALYSIS</span>
+            Phân tích thuế doanh nghiệp<span>TAX ANALYSIS</span>
           </CardTitle>
           <Chart2 />
         </Card>
         <Card ref={leftBox2.ref} style={{ gridArea: "5 / 1 / 7 / 2" }}>
           <CardTitle>
-            行政处罚信息<span>PENALTY INFORMATION</span>
+            Thông tin xử phạt hành chính<span>PENALTY INFORMATION</span>
           </CardTitle>
           <Chart3 />
         </Card>
         <Card ref={rightBox.ref} style={{ gridArea: "1 / 4 / 3 / 5" }}>
           <CardTitle>
-            企业收益总数统计<span>REVENUE STATISTICS</span>
+            Thống kê tổng doanh thu DN<span>REVENUE STATISTICS</span>
           </CardTitle>
           <Chart4 />
         </Card>
         <Card ref={rightBox1.ref} style={{ gridArea: "3 / 4 / 5 / 5" }}>
           <CardTitle>
-            企业能耗分析<span>ENERGY CONSUMPTION ANALYSIS</span>
+            Phân tích năng lượng DN<span>ENERGY CONSUMPTION ANALYSIS</span>
           </CardTitle>
           <Chart5 />
         </Card>
         <Card ref={rightBox2.ref} style={{ gridArea: "5 / 4 / 7 / 5" }}>
           <CardTitle>
-            企业税收分析<span>TAX ANALYSIS</span>
+            Phân tích thuế doanh nghiệp<span>TAX ANALYSIS</span>
           </CardTitle>
           <Chart6 />
         </Card>

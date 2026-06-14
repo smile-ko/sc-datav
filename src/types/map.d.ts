@@ -1,6 +1,6 @@
 /**
- * 通用 GeoJSON 类型定义
- * 兼容 FeatureCollection、Feature、Geometry 各类型
+ * Định nghĩa kiểu GeoJSON tổng quát
+ * Tương thích FeatureCollection, Feature, Geometry
  */
 export type GeoJSONGeometryType =
   | "Point"
@@ -18,7 +18,7 @@ export interface GeoJSONGeometry {
     | number[][] // LineString
     | number[][][] // Polygon
     | number[][][][] // MultiPolygon
-    | number[][][][][]; // 兼容 GeometryCollection 的嵌套情况
+    | number[][][][][]; // Tương thích trường hợp lồng nhau của GeometryCollection
 }
 
 /**
@@ -45,7 +45,7 @@ export interface GeoJSONFeatureCollection<
 }
 
 /**
- * 如果你想描述你提供的具体数据结构，可以基于通用类型扩展：
+ * Nếu bạn muốn mô tả cấu trúc dữ liệu cụ thể, có thể mở rộng dựa trên kiểu tổng quát:
  */
 export interface CityProperties {
   adcode: number;

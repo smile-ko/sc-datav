@@ -26,7 +26,7 @@ type LineOption = ComposeOption<
 >;
 
 const colors = ["#fbdf88", "#ea580c"];
-const dataType = { type1: "今年同期", type2: "去年同期" };
+const dataType = { type1: "Cùng kỳ năm nay", type2: "Cùng kỳ năm trước" };
 
 let data: [string[], number[], number[]] = [[], [], []];
 
@@ -44,9 +44,9 @@ export default function Chart2() {
     if (chartRef.current) {
       chartRef.current?.dispatchAction({
         type: "dataZoom",
-        // 开始位置的数值
+        // Giá trị vị trí bắt đầu
         startValue: xLength.current,
-        // 结束位置的数值
+        // Giá trị vị trí kết thúc
         endValue: xLength.current + 8,
       });
       xLength.current = (xLength.current + 1) % (data[0].length - 8);
@@ -143,7 +143,7 @@ export default function Chart2() {
         },
         series: [
           {
-            name: "今年同期",
+            name: "Cùng kỳ năm nay",
             type: "line",
             symbol: "none",
             smooth: true,
@@ -174,14 +174,14 @@ export default function Chart2() {
               data: [
                 {
                   type: "max",
-                  name: "最大值",
+                  name: "Lớn nhất",
                 },
               ],
             },
             data: data[1],
           },
           {
-            name: "去年同期",
+            name: "Cùng kỳ năm trước",
             type: "line",
             symbol: "none",
             smooth: true,
@@ -212,7 +212,7 @@ export default function Chart2() {
               data: [
                 {
                   type: "max",
-                  name: "最大值",
+                  name: "Lớn nhất",
                 },
               ],
             },

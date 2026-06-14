@@ -4,8 +4,8 @@ const useAnimationFrame = (
   callback: (timestamp: number) => void,
   running: boolean
 ) => {
-  const savedCallback = useRef(callback); // 传进来的callback
-  const requestId = useRef(0); // 当前正在执行的requestId
+  const savedCallback = useRef(callback); // Callback được truyền vào
+  const requestId = useRef(0); // RequestId đang thực thi hiện tại
 
   useEffect(() => {
     savedCallback.current = callback;
@@ -15,7 +15,7 @@ const useAnimationFrame = (
     function tick(timestamp: number) {
       savedCallback.current(timestamp);
       if (running) {
-        // 当running为true时，才启动下一个，并拿到最新的requestId
+        // Khi running=true, mới khởi động tiếp theo và lấy requestId mới nhất
         requestId.current = requestAnimationFrame(tick);
       }
     }

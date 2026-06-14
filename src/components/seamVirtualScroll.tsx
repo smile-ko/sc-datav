@@ -104,7 +104,7 @@ const ScrollItem = styled.span`
   }
 `;
 
-const Empty = styled.div.attrs({ children: "暂无数据" })`
+const Empty = styled.div.attrs({ children: "Không có dữ liệu" })`
   width: 100%;
   height: 100%;
   display: flex;
@@ -230,7 +230,7 @@ const Index: FC<SeamVirtualScroll<Record<string, React.ReactNode>>> = (
   };
 
   /**
-   * 鼠标移动，移除方法
+   * Di chuột, phương thức gỡ bỏ
    * @param flag
    * @returns
    */

@@ -17,11 +17,11 @@ type BarOption = ComposeOption<
 const data = [3000, 2000, 4000, 5000, 4500];
 const colors = ["#fbdf88", "#ea580c"];
 const xData = [
-  "50万以下",
-  "50～100万",
-  "100～500万",
-  "500～1000万",
-  "1000万以上",
+  "Dưới 50 vạn",
+  "50～100 vạn",
+  "100～500 vạn",
+  "500～1000 vạn",
+  "Trên 1000 vạn",
 ];
 export default function Chart6() {
   const chartRef = useRef<EChartsType>(null);

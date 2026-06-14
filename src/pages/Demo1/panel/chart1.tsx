@@ -91,7 +91,7 @@ export default function Chart1() {
                   offset: index,
                   color: color,
                 })),
-                global: false, // 缺省为 false
+                global: false, // Mặc định là false
               },
             },
             showBackground: true,

@@ -146,7 +146,7 @@ export default function Headder(props: ComponentProps<typeof TitleWrapper>) {
   return (
     <TitleWrapper {...props}>
       <Bg />
-      <Title>四川省智慧城市数据大脑</Title>
+      <Title>Trí tuệ dữ liệu đô thị thông minh Tứ Xuyên</Title>
       <Github href="https://github.com/knight-L/datav" target="_blank" />
     </TitleWrapper>
   );

@@ -157,30 +157,30 @@ export default function Panel() {
     <AutoFit>
       <Radial ref={radialRef} />
       <TitleWrapper ref={topBox.ref}>
-        <Title>经济运行监测</Title>
+        <Title>Giám sát vận hành kinh tế</Title>
         <Github href="https://github.com/knight-L/datav" target="_blank" />
       </TitleWrapper>
       <GridWrapper>
         <Card ref={leftBox.ref} style={{ gridArea: "1 / 1 / 3 / 2" }}>
-          <CardTitle>月度进出口商品总价值</CardTitle>
+          <CardTitle>Tổng giá trị hàng hóa XNK hàng tháng</CardTitle>
           <Chart1 />
         </Card>
         <Card ref={leftBox1.ref} style={{ gridArea: "3 / 1 / 5 / 2" }}>
-          <CardTitle>进出口商品品类贸易值</CardTitle>
+          <CardTitle>Giá trị TM theo chủng loại hàng XNK</CardTitle>
           <Chart2 />
         </Card>
         <Card ref={rightBox.ref} style={{ gridArea: "1 / 4 / 3 / 5" }}>
-          <CardTitle style={{ textAlign: "right" }}>三产季度增加值</CardTitle>
+          <CardTitle style={{ textAlign: "right" }}>GTGT ngành dịch vụ theo quý</CardTitle>
           <Chart3 />
         </Card>
         <Card ref={rightBox1.ref} style={{ gridArea: "3 / 4 / 5 / 5" }}>
-          <CardTitle style={{ textAlign: "right" }}>进出口商品信息</CardTitle>
+          <CardTitle style={{ textAlign: "right" }}>Thông tin hàng hóa XNK</CardTitle>
           <Chart4 />
         </Card>
 
         <BottomBox ref={bottomBox.ref}>
-          <Button onClick={toggleMapStyle}>切换样式</Button>
-          <Button onClick={togglePureMode}>纯净模式</Button>
+          <Button onClick={toggleMapStyle}>Đổi kiểu bản đồ</Button>
+          <Button onClick={togglePureMode}>Chế độ thuần túy</Button>
         </BottomBox>
       </GridWrapper>
     </AutoFit>

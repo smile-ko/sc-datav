@@ -3,10 +3,10 @@ import NumberAnimation from "@/components/numberAnimation";
 
 const data = [
   {
-    label: "线路",
+    label: "Đường dây",
     value: 120,
-    unit: "回",
-    label2: "长度",
+    unit: "tuyến",
+    label2: "Chiều dài",
     value2: 1220,
     unit2: "KM",
     icon: (
@@ -16,10 +16,10 @@ const data = [
     ),
   },
   {
-    label: "变电站",
+    label: "Trạm biến áp",
     value: 48,
-    unit: "座",
-    label2: "功率",
+    unit: "trạm",
+    label2: "Công suất",
     value2: 1820,
     unit2: "MVA",
     icon: (
@@ -30,10 +30,10 @@ const data = [
     ),
   },
   {
-    label: "电缆",
+    label: "Cáp",
     value: 140,
-    unit: "回",
-    label2: "长度",
+    unit: "tuyến",
+    label2: "Chiều dài",
     value2: 1520,
     unit2: "KM",
     icon: (
@@ -43,10 +43,10 @@ const data = [
     ),
   },
   {
-    label: "换流站",
+    label: "Trạm chuyển đổi",
     value: 52,
-    unit: "座",
-    label2: "功率",
+    unit: "trạm",
+    label2: "Công suất",
     value2: 1120,
     unit2: "MVA",
     icon: (

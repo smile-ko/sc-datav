@@ -3,7 +3,7 @@ name: Datav Demo
 on:
   push:
     tags:
-      - 'v*'  # 仅当推送 v 开头的 tag 时触发，例如 v1.0.0
+      - 'v*'  # Chỉ kích hoạt khi push tag bắt đầu bằng v, ví dụ v1.0.0
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
       - name: 📦 Install pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 10  # 可以指定版本
+          version: 10  # Có thể chỉ định phiên bản
 
       - name: ⚙️ Setup Node.js
         uses: actions/setup-node@v4

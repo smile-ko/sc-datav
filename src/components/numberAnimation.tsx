@@ -20,7 +20,7 @@ export default function NumberAnimation(props: NumberAnimationProps) {
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        // 只在第一次进入视口时触发
+        // Chỉ kích hoạt khi lần đầu tiên vào viewport
         if (entry.isIntersecting) {
           tween = gsap.to(fromVal, {
             current: value,

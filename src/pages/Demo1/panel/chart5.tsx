@@ -15,10 +15,10 @@ type PieOption = ComposeOption<
 const color = ["#fbdf88", "#ffa800", "#ff5b00", "#ff3000"];
 
 const trafficWay = [
-  { name: "第一季度", value: 20 },
-  { name: "第二季度", value: 10 },
-  { name: "第三季度", value: 30 },
-  { name: "第四季度", value: 40 },
+  { name: "Quý 1", value: 20 },
+  { name: "Quý 2", value: 10 },
+  { name: "Quý 3", value: 30 },
+  { name: "Quý 4", value: 40 },
 ];
 
 const data = trafficWay.reduce<PieSeriesOption["data"]>((pre, cur, i) => {
@@ -58,7 +58,7 @@ export default function Chart5() {
         legend: {
           icon: "circle",
           orient: "vertical",
-          data: ["第一季度", "第二季度", "第三季度", "第四季度"],
+          data: ["Quý 1", "Quý 2", "Quý 3", "Quý 4"],
           top: "middle",
           right: "10%",
           textStyle: {
