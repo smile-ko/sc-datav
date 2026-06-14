@@ -14,11 +14,11 @@ type PieOption = ComposeOption<
 
 const data = [582, 421.2, 622.1, 625.3, 265, 224];
 const indicator = [
-  { name: "Thành Đô", max: 1000 },
-  { name: "Đức Dương", max: 1000 },
-  { name: "Miên Dương", max: 1000 },
-  { name: "Nghi Tân", max: 1000 },
-  { name: "Đạt Châu", max: 1000 },
+  { name: "Hà Nội", max: 1000 },
+  { name: "TP. Hồ Chí Minh", max: 1000 },
+  { name: "Hải Phòng", max: 1000 },
+  { name: "Đà Nẵng", max: 1000 },
+  { name: "Cần Thơ", max: 1000 },
 ];
 
 export default function Chart5() {

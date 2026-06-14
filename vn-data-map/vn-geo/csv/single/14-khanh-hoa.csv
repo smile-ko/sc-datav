@@ -1,0 +1,66 @@
+code,name,fullName,slug,type,provinceCode
+00045,"Nha Trang","Phường Nha Trang, Tỉnh Khánh Hòa",nha-trang,ward,14
+00050,"Nam Nha Trang","Phường Nam Nha Trang, Tỉnh Khánh Hòa",nam-nha-trang,ward,14
+00055,"Bắc Nha Trang","Phường Bắc Nha Trang, Tỉnh Khánh Hòa",bac-nha-trang,ward,14
+00097,"Tây Nha Trang","Phường Tây Nha Trang, Tỉnh Khánh Hòa",tay-nha-trang,ward,14
+00163,"Cam Lâm","Xã Cam Lâm, Tỉnh Khánh Hòa",cam-lam,commune,14
+00251,"Phan Rang","Phường Phan Rang, Tỉnh Khánh Hòa",phan-rang,ward,14
+00285,"Ninh Phước","Xã Ninh Phước, Tỉnh Khánh Hòa",ninh-phuoc,commune,14
+00412,"Ninh Hòa","Phường Ninh Hòa, Tỉnh Khánh Hòa",ninh-hoa,ward,14
+00468,"Đông Hải","Phường Đông Hải, Tỉnh Khánh Hòa",dong-hai,ward,14
+00481,"Vạn Ninh","Xã Vạn Ninh, Tỉnh Khánh Hòa",van-ninh,commune,14
+00591,"Phước Hậu","Xã Phước Hậu, Tỉnh Khánh Hòa",phuoc-hau,commune,14
+00693,"Bảo An","Phường Bảo An, Tỉnh Khánh Hòa",bao-an,ward,14
+00714,"Diên Khánh","Xã Diên Khánh, Tỉnh Khánh Hòa",dien-khanh,commune,14
+00717,"Xuân Hải","Xã Xuân Hải, Tỉnh Khánh Hòa",xuan-hai,commune,14
+00764,"Bắc Cam Ranh","Phường Bắc Cam Ranh, Tỉnh Khánh Hòa",bac-cam-ranh,ward,14
+00773,"Đông Ninh Hòa","Phường Đông Ninh Hòa, Tỉnh Khánh Hòa",dong-ninh-hoa,ward,14
+00881,"Tân Định","Xã Tân Định, Tỉnh Khánh Hòa",tan-dinh,commune,14
+00927,"Ninh Chử","Phường Ninh Chử, Tỉnh Khánh Hòa",ninh-chu,ward,14
+01004,"Diên Điền","Xã Diên Điền, Tỉnh Khánh Hòa",dien-dien,commune,14
+01070,"Vĩnh Hải","Xã Vĩnh Hải, Tỉnh Khánh Hòa",vinh-hai,commune,14
+01149,"Phước Hữu","Xã Phước Hữu, Tỉnh Khánh Hòa",phuoc-huu,commune,14
+01168,"Phước Dinh","Xã Phước Dinh, Tỉnh Khánh Hòa",phuoc-dinh,commune,14
+01285,"Đô Vinh","Phường Đô Vinh, Tỉnh Khánh Hòa",do-vinh,ward,14
+01299,"Cam Linh","Phường Cam Linh, Tỉnh Khánh Hòa",cam-linh,ward,14
+01351,"Bắc Ninh Hòa","Xã Bắc Ninh Hòa, Tỉnh Khánh Hòa",bac-ninh-hoa,commune,14
+01370,"Ninh Sơn","Xã Ninh Sơn, Tỉnh Khánh Hòa",ninh-son,commune,14
+01390,"Ba Ngòi","Phường Ba Ngòi, Tỉnh Khánh Hòa",ba-ngoi,ward,14
+01396,"Vạn Thắng","Xã Vạn Thắng, Tỉnh Khánh Hòa",van-thang,commune,14
+01423,"Nam Ninh Hòa","Xã Nam Ninh Hòa, Tỉnh Khánh Hòa",nam-ninh-hoa,commune,14
+01429,"Cam Ranh","Phường Cam Ranh, Tỉnh Khánh Hòa",cam-ranh,ward,14
+01435,"Ninh Hải","Xã Ninh Hải, Tỉnh Khánh Hòa",ninh-hai,commune,14
+01536,"Tu Bông","Xã Tu Bông, Tỉnh Khánh Hòa",tu-bong,commune,14
+01723,"Thuận Nam","Xã Thuận Nam, Tỉnh Khánh Hòa",thuan-nam,commune,14
+01762,"Hòa Thắng","Phường Hòa Thắng, Tỉnh Khánh Hòa",hoa-thang,ward,14
+01777,"Hòa Trí","Xã Hòa Trí, Tỉnh Khánh Hòa",hoa-tri,commune,14
+01835,"Thuận Bắc","Xã Thuận Bắc, Tỉnh Khánh Hòa",thuan-bac,commune,14
+01843,"Đại Lãnh","Xã Đại Lãnh, Tỉnh Khánh Hòa",dai-lanh,commune,14
+01905,"Cà Ná","Xã Cà Ná, Tỉnh Khánh Hòa",ca-na,commune,14
+01964,"Lâm Sơn","Xã Lâm Sơn, Tỉnh Khánh Hòa",lam-son,commune,14
+01969,"Suối Dầu","Xã Suối Dầu, Tỉnh Khánh Hòa",suoi-dau,commune,14
+01970,"Suối Hiệp","Xã Suối Hiệp, Tỉnh Khánh Hòa",suoi-hiep,commune,14
+02022,"Nam Cam Ranh","Xã Nam Cam Ranh, Tỉnh Khánh Hòa",nam-cam-ranh,commune,14
+02034,"Diên Lạc","Xã Diên Lạc, Tỉnh Khánh Hòa",dien-lac,commune,14
+02289,"Cam An","Xã Cam An, Tỉnh Khánh Hòa",cam-an,commune,14
+02337,"Vạn Hưng","Xã Vạn Hưng, Tỉnh Khánh Hòa",van-hung,commune,14
+02425,"Tây Ninh Hòa","Xã Tây Ninh Hòa, Tỉnh Khánh Hòa",tay-ninh-hoa,commune,14
+02480,"Diên Thọ","Xã Diên Thọ, Tỉnh Khánh Hòa",dien-tho,commune,14
+02529,"Diên Lâm","Xã Diên Lâm, Tỉnh Khánh Hòa",dien-lam,commune,14
+02550,"Mỹ Sơn","Xã Mỹ Sơn, Tỉnh Khánh Hòa",my-son,commune,14
+02612,"Công Hải","Xã Công Hải, Tỉnh Khánh Hòa",cong-hai,commune,14
+02759,"Bác Ái","Xã Bác Ái, Tỉnh Khánh Hòa",bac-ai,commune,14
+02800,"Khánh Sơn","Xã Khánh Sơn, Tỉnh Khánh Hòa",khanh-son,commune,14
+02822,"Khánh Vĩnh","Xã Khánh Vĩnh, Tỉnh Khánh Hòa",khanh-vinh,commune,14
+02831,"Bác Ái Tây","Xã Bác Ái Tây, Tỉnh Khánh Hòa",bac-ai-tay,commune,14
+02890,"Đông Khánh Sơn","Xã Đông Khánh Sơn, Tỉnh Khánh Hòa",dong-khanh-son,commune,14
+02899,"Anh Dũng","Xã Anh Dũng, Tỉnh Khánh Hòa",anh-dung,commune,14
+02901,"Nam Khánh Vĩnh","Xã Nam Khánh Vĩnh, Tỉnh Khánh Hòa",nam-khanh-vinh,commune,14
+02971,"Bác Ái Đông","Xã Bác Ái Đông, Tỉnh Khánh Hòa",bac-ai-dong,commune,14
+02980,"Bắc Khánh Vĩnh","Xã Bắc Khánh Vĩnh, Tỉnh Khánh Hòa",bac-khanh-vinh,commune,14
+03002,"Phước Hà","Xã Phước Hà, Tỉnh Khánh Hòa",phuoc-ha,commune,14
+03069,"Tây Khánh Sơn","Xã Tây Khánh Sơn, Tỉnh Khánh Hòa",tay-khanh-son,commune,14
+03071,"Trung Khánh Vĩnh","Xã Trung Khánh Vĩnh, Tỉnh Khánh Hòa",trung-khanh-vinh,commune,14
+03098,"Tây Khánh Vĩnh","Xã Tây Khánh Vĩnh, Tỉnh Khánh Hòa",tay-khanh-vinh,commune,14
+03259,"Cam Hiệp","Xã Cam Hiệp, Tỉnh Khánh Hòa",cam-hiep,commune,14
+03318,"Trường Sa","Đặc khu Trường Sa, Tỉnh Khánh Hòa",truong-sa,commune,14

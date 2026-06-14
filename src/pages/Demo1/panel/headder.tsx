@@ -23,7 +23,7 @@ const Title = styled.div`
   text-align: center;
 
   &::after {
-    content: "SICHUAN SMART BRAIN";
+    content: "VIETNAM SMART DATA";
     display: block;
     font-size: 12px;
     letter-spacing: 12px;
@@ -146,7 +146,7 @@ export default function Headder(props: ComponentProps<typeof TitleWrapper>) {
   return (
     <TitleWrapper {...props}>
       <Bg />
-      <Title>Trí tuệ dữ liệu đô thị thông minh Tứ Xuyên</Title>
+      <Title>Trí tuệ dữ liệu đô thị thông minh Việt Nam</Title>
       <Github href="https://github.com/knight-L/datav" target="_blank" />
     </TitleWrapper>
   );

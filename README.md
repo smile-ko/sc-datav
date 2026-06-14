@@ -42,7 +42,7 @@
 ## Tính năng
 
 1. **Trực quan hóa bản đồ 3D**: Render bản đồ 3D dựa trên Three.js, hiệu ứng đường bay viền, hiệu ứng quét sáng cạnh
-2. **Hiển thị bản đồ cấp tỉnh**: Thể hiện chính xác đường viền địa lý tỉnh Tứ Xuyên
+2. **Hiển thị bản đồ cấp tỉnh**: Thể hiện chính xác đường viền địa lý 34 tỉnh/thành Việt Nam
 3. **Liên kết đa biểu đồ**: Nhiều hình thức trực quan hóa dữ liệu như biểu đồ cột, biểu đồ đường
 4. **Thiết kế responsive**: Hỗ trợ thích ứng đa kích thước màn hình
 5. **Bảng điều khiển debug thời gian thực**: Sử dụng Leva để điều chỉnh tham số thời gian thực
@@ -66,8 +66,8 @@
 ```
 src/
 ├── assets/             # Tài nguyên tĩnh
-│   ├── sc.json         # Dữ liệu địa lý tỉnh Tứ Xuyên
-│   └── sc_outline.json # Dữ liệu đường viền tỉnh Tứ Xuyên
+│   ├── sc.json         # Dữ liệu địa lý 34 tỉnh/thành Việt Nam
+│   └── sc_outline.json # Dữ liệu đường viền Việt Nam
 ├── components/         # Component dùng chung
 │   ├── chart.tsx       # Component biểu đồ
 │   └── seamVirtualScroll.tsx # Component cuộn ảo
@@ -112,3 +112,9 @@ pnpm build
 # Xem trước kết quả build
 pnpm preview
 ```
+
+## Nguồn dữ liệu
+
+- **Dự án gốc**: [knight-L/sc-datav](https://github.com/knight-L/sc-datav) — Màn hình trực quan hóa dữ liệu Three.js + React
+- **Dữ liệu địa lý hành chính Việt Nam**: [zuydd/vn-geo](https://github.com/zuydd/vn-geo) — Danh sách tỉnh/thành phố và xã/phường sau sáp nhập 2025
+- **Dữ liệu GIS ranh giới tỉnh**: [adminvsrm/GISData](https://github.com/adminvsrm/GISData) — GeoJSON ranh giới hành chính 34 tỉnh/thành (Post-2025)

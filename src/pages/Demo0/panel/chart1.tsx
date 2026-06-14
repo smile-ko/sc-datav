@@ -54,7 +54,7 @@ export default function Chart1() {
           {
             top: "50%",
             left: "center",
-            text: "Thành Đô",
+            text: "Hà Nội",
             textStyle: { color: "rgba(255, 255, 255, 0.6)" },
           },
         ],
